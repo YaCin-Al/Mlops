@@ -1,0 +1,29 @@
+# Data (gérée par DVC) : on ignore le contenu, pas les dossiers
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/features/*
+!data/features/.gitkeep
+# Ne pas ignorer les métadonnées et pointeurs DVC
+!*.dvc
+!data/**/.dvc
+!data/**/.gitignore
+.dvc/tmp/
+# Modèles (gérés par MLflow / DVC)
+models/*.pkl
+models/*.onnx
+# MLflow (local)
+mlruns/
+mlflow.db
+# Environnements
+.env
+venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+# Jupyter
+.ipynb_checkpoints/
+# Archives
+*.zip
